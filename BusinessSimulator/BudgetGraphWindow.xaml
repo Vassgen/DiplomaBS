@@ -1,0 +1,11 @@
+﻿<Window x:Class="BusinessSimulator.BudgetGraphWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="График бюджета"
+        Height="400" Width="600"
+        WindowStartupLocation="CenterOwner"
+        Background="White">
+    <Grid Margin="10">
+        <Canvas x:Name="BudgetCanvas" Background="White" ClipToBounds="False"/>
+    </Grid>
+</Window>
